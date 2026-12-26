@@ -1,0 +1,22 @@
+# The name of the check says which button to use. A squash into main, or from main back to
+# develop, takes away the history that both have in common, and the next release has conflicts.
+name: Merge
+on:
+  pull_request:
+    types:
+      - opened
+      - reopened
+      - synchronize
+      - edited
+permissions: {}
+jobs:
+  button:
+    name: ${{ github.base_ref == 'main' && !(github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'develop' || startsWith(github.head_ref, 'hotfix/'))) && 'Send this to develop' || (github.base_ref == 'main' || (github.base_ref == 'develop' && github.head_ref == 'main' && github.event.pull_request.head.repo.full_name == github.repository)) && 'Use "Create a merge commit"' || 'Use "Squash and merge"' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - if: github.base_ref == 'main' && !(github.event.pull_request.head.repo.full_name == github.repository && (github.head_ref == 'develop' || startsWith(github.head_ref, 'hotfix/')))
+        run: |
+          echo "::error::Only develop and branches with the name hotfix/... go to main. Send this to develop."
+          exit 1
+      - run: echo "The name of this check says which button to use."

@@ -1,0 +1,30 @@
+# Settings of Forge. All keys: https://github.com/albertocanojaen/forge/blob/7902672a14fc3d05683ff176c2fe2b46fa8fd60b9dd829ad2c86926b6c897069/docs/MVP.md#configuration
+version: 1
+agent:
+  # A trial, so a run may cost less than the default of 5.
+  max_usd: 1
+app:
+  install: npm ci
+  test: npm test -- --reporter=default --reporter=junit --outputFile.junit="$PWD/reports/junit.xml"
+  junit: reports/junit.xml
+restrictions:
+  - id: no-secrets-in-the-page
+    rule: The page has no secret, because everybody who opens it can read all of it.
+    checks:
+      - kind: files
+        never:
+          - .env
+          - .env.*
+          - "*.pem"
+          - "*.key"
+        except:
+          - .env.example
+  - id: one-package-manager
+    rule: Packages come from npm only.
+    checks:
+      - kind: files
+        never:
+          - pnpm-lock.yaml
+          - yarn.lock
+          - bun.lock
+          - bun.lockb

@@ -1,0 +1,29 @@
+# After a hotfix, main has something that develop does not have. This opens the pull request for it.
+name: Sync
+on:
+  push:
+    branches: [main]
+permissions: {}
+concurrency:
+  group: sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # After a release, both have the same files.
+          if git diff --quiet origin/develop...HEAD; then echo "develop has all of main."; exit; fi
+          open="$(gh pr list --base develop --head main --state open --json number --jq length)"
+          if [[ "$open" != 0 ]]; then echo "The pull request is open already."; exit; fi
+          gh pr create --base develop --head main --title "Bring main back to develop" --body "main has a change that develop does not have. Merge this with **Create a merge commit**, not with a squash."

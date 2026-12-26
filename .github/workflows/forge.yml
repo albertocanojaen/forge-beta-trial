@@ -1,0 +1,17 @@
+name: Forge
+on:
+  issues:
+    types: [labeled]
+permissions: {}
+jobs:
+  forge:
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    uses: albertocanojaen/forge/.github/workflows/forge.yml@7902672a14fc3d05683ff176c2fe2b46fa8fd60b9dd829ad2c86926b6c897069
+    secrets:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
+      OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+      FORGE_PROJECT_TOKEN: ${{ secrets.FORGE_PROJECT_TOKEN }}

@@ -1,0 +1,10 @@
+# Fails when a pull request breaks a restriction of forge.yml.
+name: Restrictions
+on:
+  pull_request:
+permissions: {}
+jobs:
+  restrictions:
+    permissions:
+      contents: read
+    uses: albertocanojaen/forge/.github/workflows/check.yml@7902672a14fc3d05683ff176c2fe2b46fa8fd60b9dd829ad2c86926b6c897069
