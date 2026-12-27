@@ -1,0 +1,45 @@
+# What this repo has of the harness. Change it, and then run "forge harness sync".
+source: albertocanojaen/forge-harness
+environments:
+  - opencode
+level: balanced
+bundles:
+  product:
+    mcps: []
+  architecture:
+    mcps:
+      - context7
+  sprint:
+    mcps:
+      - github
+  build:
+    mcps:
+      - context7
+      - playwright
+  fix:
+    mcps:
+      - playwright
+  review:
+    mcps:
+      - context7
+      - github
+  release:
+    mcps:
+      - github
+  retro:
+    mcps:
+      - github
+  typescript:
+    mcps: []
+  react:
+    mcps:
+      - context7
+  nextjs:
+    mcps:
+      - context7
+  nestjs:
+    mcps:
+      - context7
+  prisma:
+    mcps:
+      - context7
