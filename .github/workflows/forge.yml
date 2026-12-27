@@ -9,7 +9,7 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-    uses: albertocanojaen/forge/.github/workflows/forge.yml@67a33a685be26e5e1567a02b10f43ea4043a1e5c82ebd558908e435f9dcd8455
+    uses: albertocanojaen/forge/.github/workflows/forge.yml@01ea27fed3cfa1d643dbd71cd60bd545ba3ac1392ca8d49e0c95e361a2174e31
     secrets:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
