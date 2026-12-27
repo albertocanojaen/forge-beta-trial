@@ -7,4 +7,4 @@ jobs:
   restrictions:
     permissions:
       contents: read
-    uses: albertocanojaen/forge/.github/workflows/check.yml@f96a42ff62382a21bf4e44434f0c2514df6ab7ff2d31ecc3706f66740005a50e
+    uses: albertocanojaen/forge/.github/workflows/check.yml@2ef22875eb09276b5ca047589a15495428a586b261a066c698fd725085cf9e70
