@@ -1,4 +1,4 @@
-# Settings of Forge. All keys: https://github.com/albertocanojaen/forge/blob/01ea27fed3cfa1d643dbd71cd60bd545ba3ac1392ca8d49e0c95e361a2174e31/docs/MVP.md#configuration
+# Settings of Forge. All keys: https://github.com/albertocanojaen/forge/blob/649294cf1c6c6e18fd1c18aa10949d1f8438bf9bf3f434a98173659b6a682f50/docs/MVP.md#configuration
 version: 1
 # A second agent judges each criterion, and its answer can start another round.
 review: { model: claude-haiku-5-5, effort: medium }
