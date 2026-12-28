@@ -9,7 +9,9 @@
     ".opencode/rules/react.md",
     ".opencode/rules/security.md",
     ".opencode/rules/tests.md",
-    ".opencode/rules/typescript.md"
+    ".opencode/rules/typescript.md",
+    ".opencode/rules/contracts.md",
+    ".opencode/rules/login.md"
   ],
   "mcp": {
     "servers": {
@@ -32,6 +34,10 @@
           "@playwright/mcp@0.0.88",
           "--headless"
         ]
+      },
+      "notion": {
+        "type": "remote",
+        "url": "https://mcp.notion.com/mcp"
       }
     }
   }

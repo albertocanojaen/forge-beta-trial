@@ -5,13 +5,15 @@ environments:
 level: balanced
 bundles:
   product:
-    mcps: []
+    mcps:
+      - notion
   architecture:
     mcps:
       - context7
   sprint:
     mcps:
       - github
+      - notion
   build:
     mcps:
       - context7
@@ -29,6 +31,7 @@ bundles:
   retro:
     mcps:
       - github
+      - notion
   typescript:
     mcps: []
   react:
@@ -43,3 +46,14 @@ bundles:
   prisma:
     mcps:
       - context7
+  verify:
+    mcps:
+      - playwright
+  security:
+    mcps:
+      - context7
+  login:
+    mcps:
+      - context7
+  contracts:
+    mcps: []
