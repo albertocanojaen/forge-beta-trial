@@ -1,0 +1,188 @@
+# Written by "forge harness". Do not change it.
+commit: 433016b0831918df55733ec1a486461c77283cad
+version: 0.7.1
+choice: 7d449f4dda677be82fb192595cc4c08eac0b67c5789e5e503fa85ec80b790d2c
+files:
+  - path: .opencode/agents/builder.md
+    sha256: 096048d9814837082180a2b250ffd581408410b2f09bebe8c4a22ee8d67f2716
+  - path: .opencode/agents/fixer.md
+    sha256: ae40a1adb71b60d2c0124ec023c0fb3f4c58cc9c0d2a1dac16575a0d1d65e95b
+  - path: .opencode/agents/reviewer.md
+    sha256: e8699f1a78eb7cbeff172f43ead8b524aad0d66c35b47902e3cd84e70efae325
+  - path: .opencode/commands/architecture.md
+    sha256: 36520d3d6cc09a815c66a530643d7b594eda911a7c7d508ab0a0d3db7a5a5df9
+  - path: .opencode/commands/brief.md
+    sha256: 5c1b7bb4c9718acb6baf051a23fd9f2a901d546386da07057da379b8ad2b4e7f
+  - path: .opencode/commands/build.md
+    sha256: 82d92bd696e64fd968ea42860bc324d43cd3eff4e4fc09a868a1c357f4592edd
+  - path: .opencode/commands/fix.md
+    sha256: 9e0ecdc74232ac9d1bf318d7a6185a6d268ab90e12f97d95141bf0fa66cd95a9
+  - path: .opencode/commands/release.md
+    sha256: 49822ef2e43e54c7869fcf7586458f71bd8bd400dd114f4e70aa7f31e2e0707f
+  - path: .opencode/commands/retro.md
+    sha256: 004da40c390d61056b1a48b9993e40b665fe79cfe80611fdd51e666e94715f08
+  - path: .opencode/commands/review.md
+    sha256: 0c5967cce2f9456bd41fbcbb7be331d3d25bc549781aa45fda20ed93f6621a29
+  - path: .opencode/commands/sprint.md
+    sha256: e434faa01e8b7ae13bb2eb9cd118d26a2d8432d61d530e8b879e529856346f09
+  - path: .opencode/rules/code.md
+    sha256: 8788cd3a705d3df1aa5074e4d3e429658d341a2eecbf6b7a9bb77e06031de4f0
+  - path: .opencode/rules/delivery.md
+    sha256: 73720baf82bc62a13f0caacc00a73799be35244868b4ce7ddae312a712277ab5
+  - path: .opencode/rules/nestjs.md
+    sha256: 7f84f9e844fff672d1d23642b849fa82c1cae28ec90ef9d3664bcad0403a82cf
+  - path: .opencode/rules/nextjs.md
+    sha256: dfddd93effb521fa9a438806e1086ea1416b1280d12e1a8cf47fa78b453a1a4a
+  - path: .opencode/rules/prisma.md
+    sha256: 748fa5947ffc5836a5e408320829af37479a6e40ab6252d520f6a2f5e830067b
+  - path: .opencode/rules/react.md
+    sha256: 288bcb1909af8d4f465c9ea4216d187c0ea512eb5744adc9b2d662cb40e9d61c
+  - path: .opencode/rules/security.md
+    sha256: 5034ce6185449480cb33c4a61cb11d244e91b775eba560e1fdf6e3151cfdbce2
+  - path: .opencode/rules/tests.md
+    sha256: 29557fc89df20f429136dfb2ded29b4e59d43d85db00c494bd1ddc60960e050b
+  - path: .opencode/rules/typescript.md
+    sha256: ca669674e058848b3a2f26b902bbfe988924c75f7b6752b6a76e77c6fb62d551
+  - path: .opencode/skills/build-story/SKILL.md
+    sha256: 599690cc98a835a187ee674ef8bc61671bbd271c9cbe813e605ed38599dc5b66
+  - path: .opencode/skills/build-story/output.schema.json
+    sha256: d8f783cb547602b1df1f6d6d49c77f6a990616acdc8d37f0e112858716523668
+  - path: .opencode/skills/build-story/scripts/check-build.mjs
+    sha256: 95cea8952990052d8a4c82a5e94c2e6abfd78434b694f53adaff31d5a24cb45c
+  - path: .opencode/skills/build-story/scripts/check-schema.mjs
+    sha256: 47baf59d243ca223e4ba8c6b499f9deb8524510121a8b464a820d6be430aad44
+  - path: .opencode/skills/build-story/scripts/repo-files.mjs
+    sha256: f783eb5bb281f1ebe2779e0fce72d23837f3774a7d9ab05caa4715af7fa8788f
+  - path: .opencode/skills/close-sprint/SKILL.md
+    sha256: 193b09e9adbede5c694fcbe762cd8d64997e0baf75e14fba9d7545142a0d7f33
+  - path: .opencode/skills/close-sprint/output.schema.json
+    sha256: 3c3dfe5a404e580ad97604afc44d63720c3597dca83e5588c658bfb9d4e717bb
+  - path: .opencode/skills/close-sprint/scripts/check-schema.mjs
+    sha256: 47baf59d243ca223e4ba8c6b499f9deb8524510121a8b464a820d6be430aad44
+  - path: .opencode/skills/decide-architecture/SKILL.md
+    sha256: e4e61f5d1b05974d69e1697b11dc2d828d3b9260fe7cb98a177da81d93e5d1cd
+  - path: .opencode/skills/decide-architecture/assets/architecture-topics.yml
+    sha256: f67f6d2afec494f03d7da97e141278debfad8b1be40939a10d483fc1aed91d9d
+  - path: .opencode/skills/decide-architecture/output.schema.json
+    sha256: 7557ab45610657d94727e007e354f39b450b8b9f7ef47b38d8c8ffc0daf3cf59
+  - path: .opencode/skills/decide-architecture/scripts/check-architecture.mjs
+    sha256: 15e73d79cc4efc302995a664b33cafebd609d8f4299b5825a85c19a3276ade8a
+  - path: .opencode/skills/decide-architecture/scripts/check-schema.mjs
+    sha256: 47baf59d243ca223e4ba8c6b499f9deb8524510121a8b464a820d6be430aad44
+  - path: .opencode/skills/decide-architecture/templates/architecture.md
+    sha256: 35d882cc8c5a3fe6682ae01e1c155eadeaf6b98c49dc2948a1e219e05d20d1c1
+  - path: .opencode/skills/fix-bug/SKILL.md
+    sha256: eb950f9fc4647b82b3a21e1f42d864fb04f3227df81341bedaed8dd1f3e568ce
+  - path: .opencode/skills/fix-bug/output.schema.json
+    sha256: cbb364c21ec7e0ea54bc7ffad177e0b89e9336a27c8f90e69a392bc034970b16
+  - path: .opencode/skills/fix-bug/scripts/check-fix.mjs
+    sha256: a40b8fba8325a5554aee09efd38fe93cc9087ecafd12f8144f915bc8724be0e2
+  - path: .opencode/skills/fix-bug/scripts/check-schema.mjs
+    sha256: 47baf59d243ca223e4ba8c6b499f9deb8524510121a8b464a820d6be430aad44
+  - path: .opencode/skills/fix-bug/scripts/repo-files.mjs
+    sha256: f783eb5bb281f1ebe2779e0fce72d23837f3774a7d9ab05caa4715af7fa8788f
+  - path: .opencode/skills/plan-sprint/SKILL.md
+    sha256: a7095b80fd68c31141119c48f973000c76f3c0f3863c19558b21cc48aee864fa
+  - path: .opencode/skills/plan-sprint/output.schema.json
+    sha256: 8db7f301a64a6119995fe3d677c7be58750f31309a357e77762aa64189a62610
+  - path: .opencode/skills/plan-sprint/scripts/check-schema.mjs
+    sha256: 47baf59d243ca223e4ba8c6b499f9deb8524510121a8b464a820d6be430aad44
+  - path: .opencode/skills/plan-sprint/scripts/check-sprint.mjs
+    sha256: 084d17f236bc8df909adb00c7e13e6f54a30c6c46ba8a82d4cc4c4d4e976bfd1
+  - path: .opencode/skills/prepare-release/SKILL.md
+    sha256: a68dccc18d140399d88da0243d0ec1e6592bdef824bda686e8b33c53422fde0f
+  - path: .opencode/skills/prepare-release/output.schema.json
+    sha256: f6beab130aed1d5ad0e3c4279e271b50281c270decbe7cbdca193d88c987e116
+  - path: .opencode/skills/prepare-release/scripts/check-release.mjs
+    sha256: 7a47165be21ac9a1e134e9b18fac62760f2d3048edfa336a6d125012ff1ee49b
+  - path: .opencode/skills/prepare-release/scripts/check-schema.mjs
+    sha256: 47baf59d243ca223e4ba8c6b499f9deb8524510121a8b464a820d6be430aad44
+  - path: .opencode/skills/prepare-release/scripts/repo-files.mjs
+    sha256: f783eb5bb281f1ebe2779e0fce72d23837f3774a7d9ab05caa4715af7fa8788f
+  - path: .opencode/skills/prepare-release/templates/release-plan.md
+    sha256: 369ed320eb8903b07ed012e9f0936c69e0e986a731f751dff4f36949ac8dd68a
+  - path: .opencode/skills/review-changes/SKILL.md
+    sha256: cd42afd09cbf2b3541b30d6cd483de266448882c91803c918a27e1990ba96cd0
+  - path: .opencode/skills/review-changes/assets/review-questions.yml
+    sha256: d37be9365d15672a2d2e5929b0c05e3c580e83dd95a41efb4d68c430475e0a22
+  - path: .opencode/skills/review-changes/output.schema.json
+    sha256: 447331bba90b8bf9d900d9009b7dc831e54026111c6f02a28bdc64b123ab87dc
+  - path: .opencode/skills/review-changes/scripts/check-review.mjs
+    sha256: 7a93672f821f05efe5834e08b6a3ac0f1d6a0fc40c50c9d16bd6a6b1dddf125f
+  - path: .opencode/skills/review-changes/scripts/check-schema.mjs
+    sha256: 47baf59d243ca223e4ba8c6b499f9deb8524510121a8b464a820d6be430aad44
+  - path: .opencode/skills/review-changes/scripts/repo-files.mjs
+    sha256: f783eb5bb281f1ebe2779e0fce72d23837f3774a7d9ab05caa4715af7fa8788f
+  - path: .opencode/skills/review-changes/templates/review-report.md
+    sha256: 85af3064774fba10cbc6ec8bbbff96d2481e7141beafe473172206d06ab235df
+  - path: .opencode/skills/write-brief/SKILL.md
+    sha256: 14cae2d6bab0b8ad6aa97e2c1718673490d794d32fda07525d4d37392253e624
+  - path: .opencode/skills/write-brief/output.schema.json
+    sha256: 7467cd6c354cd9032913d2c2bf5a6b5ca98ceea2dbc28faea019b63895c632d8
+  - path: .opencode/skills/write-brief/scripts/check-schema.mjs
+    sha256: 47baf59d243ca223e4ba8c6b499f9deb8524510121a8b464a820d6be430aad44
+  - path: .opencode/skills/write-brief/templates/brief.md
+    sha256: 718722b154c1551f0ff08c1aa043ca2e2176228e6e0a145be97dfed0d21540e2
+  - path: opencode.json
+    at:
+      - instructions
+      - .opencode/rules/code.md
+    sha256: d745b09b7b07aa4768d9b3a7c3d61462fe00ae1c8a465f1fc9b610a6f35a9f6b
+  - path: opencode.json
+    at:
+      - instructions
+      - .opencode/rules/delivery.md
+    sha256: 41c47bdc3c9f70eb0a57eedd45ac49f6aa19a5aba4f9eab8baea6a6bb66e87de
+  - path: opencode.json
+    at:
+      - instructions
+      - .opencode/rules/nestjs.md
+    sha256: 180aeeb854380e2d02b9a7c518b9f6e6addd16431fc45cbe45b738dd10d84424
+  - path: opencode.json
+    at:
+      - instructions
+      - .opencode/rules/nextjs.md
+    sha256: fd59d2466d96bc7e8e146f0241101f25c2be7b895889aeeeb916905d9ec6028c
+  - path: opencode.json
+    at:
+      - instructions
+      - .opencode/rules/prisma.md
+    sha256: 9dc9df0cee573ced529015abf967c352c0a8ce284a2ed31241577a84f491c0e2
+  - path: opencode.json
+    at:
+      - instructions
+      - .opencode/rules/react.md
+    sha256: 3e23eebe311b5d223abea3cbdc69f7c0fc6b685f97dd176bc9229d34d060bba1
+  - path: opencode.json
+    at:
+      - instructions
+      - .opencode/rules/security.md
+    sha256: ed210cbac8be5c0ead9321511f5efb8cd83d33d1c7a9001ca89c21f9b0fb5bd6
+  - path: opencode.json
+    at:
+      - instructions
+      - .opencode/rules/tests.md
+    sha256: e732e927c9d831d1c8de60063cbcd02f863a6a6fe452ea30b5a48c8b635b43b7
+  - path: opencode.json
+    at:
+      - instructions
+      - .opencode/rules/typescript.md
+    sha256: 907f303a4ed58c9cd0f637e30e691243e3997d1e79a12f9342ed1283fa207ce6
+  - path: opencode.json
+    at:
+      - mcp
+      - servers
+      - context7
+    sha256: f5ed80ca0f1b759795d0c6f58fd713e446ce2fcca7c74179118f207964d80e5c
+  - path: opencode.json
+    at:
+      - mcp
+      - servers
+      - github
+    sha256: 07ca62554ca794623dbf12eccfe37ed5bb8e4a0eddc949356523e0c2cada871a
+  - path: opencode.json
+    at:
+      - mcp
+      - servers
+      - playwright
+    sha256: 0121a546909a99a48bfc551c3984b5ef2b53c5f7740532bf8f4aa780583a5662

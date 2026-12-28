@@ -9,9 +9,10 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
-    uses: albertocanojaen/forge/.github/workflows/forge.yml@7902672a14fc3d05683ff176c2fe2b46fa8fd60b9dd829ad2c86926b6c897069
+    uses: albertocanojaen/forge/.github/workflows/forge.yml@01ea27fed3cfa1d643dbd71cd60bd545ba3ac1392ca8d49e0c95e361a2174e31
     secrets:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
       OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       FORGE_PROJECT_TOKEN: ${{ secrets.FORGE_PROJECT_TOKEN }}
