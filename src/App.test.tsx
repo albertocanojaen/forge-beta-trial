@@ -22,7 +22,8 @@ test("AC1 resets the count to 0 when Reset is pressed", () => {
 
 test("AC2 disables Reset when the count is 0", () => {
   render(<App />);
-  expect(screen.getByRole("button", { name: "Reset" })).toBeDisabled();
+  const reset = screen.getByRole("button", { name: "Reset" });
+  expect(reset.matches(":disabled")).toBe(true);
   fireEvent.click(screen.getByRole("button", { name: /Count is/ }));
-  expect(screen.getByRole("button", { name: "Reset" })).toBeEnabled();
+  expect(reset.matches(":disabled")).toBe(false);
 });
