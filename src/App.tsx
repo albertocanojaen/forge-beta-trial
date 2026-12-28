@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { CHECKSUM } from "./checksum";
 
 /** This is the example of the template. Replace it with your first story. */
 export default function App() {
@@ -9,6 +10,9 @@ export default function App() {
       <button type="button" onClick={() => setCount(count + 1)}>
         Count is {count}
       </button>
+      <p>
+        SHA-256 of &quot;forge beta trial, second round&quot;: <code>{CHECKSUM}</code>
+      </p>
     </main>
   );
 }
