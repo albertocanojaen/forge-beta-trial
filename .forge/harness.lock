@@ -1,14 +1,20 @@
 # Written by "forge harness". Do not change it.
-commit: 433016b0831918df55733ec1a486461c77283cad
-version: 0.7.1
-choice: 7d449f4dda677be82fb192595cc4c08eac0b67c5789e5e503fa85ec80b790d2c
+commit: 359343a88a1632675c649f4f851806f73eb1792d
+version: 0.11.0
+choice: 7e8b93a2129496d33e22019094bb31064e2723f10b4a3837ad50f5e6eb2dfef4
 files:
+  - path: .opencode/agents/attacker.md
+    sha256: cb1e5eb1f34460ad1ce9846fdb26c9b64240fca4cbc667124fed897839b2cdd0
   - path: .opencode/agents/builder.md
     sha256: 096048d9814837082180a2b250ffd581408410b2f09bebe8c4a22ee8d67f2716
+  - path: .opencode/agents/defender.md
+    sha256: 0fba7c48c26f66743620605b0a2a0c457967ac7fe536fe877abdf44b9627d08c
   - path: .opencode/agents/fixer.md
     sha256: ae40a1adb71b60d2c0124ec023c0fb3f4c58cc9c0d2a1dac16575a0d1d65e95b
   - path: .opencode/agents/reviewer.md
     sha256: e8699f1a78eb7cbeff172f43ead8b524aad0d66c35b47902e3cd84e70efae325
+  - path: .opencode/agents/verifier.md
+    sha256: 95c66644a36495b4a5efe61d2ad6aa49525f1bd743d3cb4cf1eccd87ec23933a
   - path: .opencode/commands/architecture.md
     sha256: 36520d3d6cc09a815c66a530643d7b594eda911a7c7d508ab0a0d3db7a5a5df9
   - path: .opencode/commands/brief.md
@@ -23,12 +29,20 @@ files:
     sha256: 004da40c390d61056b1a48b9993e40b665fe79cfe80611fdd51e666e94715f08
   - path: .opencode/commands/review.md
     sha256: 0c5967cce2f9456bd41fbcbb7be331d3d25bc549781aa45fda20ed93f6621a29
+  - path: .opencode/commands/security.md
+    sha256: 7d334ffd1ee45680d4a524a0a6b87898fd861a41c038c235a49e64a453ab4677
   - path: .opencode/commands/sprint.md
     sha256: e434faa01e8b7ae13bb2eb9cd118d26a2d8432d61d530e8b879e529856346f09
+  - path: .opencode/commands/verify.md
+    sha256: 313344a1dda6b90bc02f5fbba1edb3ed4f3ea9c1bddcaee7ccc124d3aff6f17d
   - path: .opencode/rules/code.md
     sha256: 8788cd3a705d3df1aa5074e4d3e429658d341a2eecbf6b7a9bb77e06031de4f0
+  - path: .opencode/rules/contracts.md
+    sha256: 79954138ac55833984b5d92626998223bf02096ef597e9d19b04eac0b9df7198
   - path: .opencode/rules/delivery.md
     sha256: 73720baf82bc62a13f0caacc00a73799be35244868b4ce7ddae312a712277ab5
+  - path: .opencode/rules/login.md
+    sha256: 7eba23f4376c164d2dcca64b64746d14c6cc634198ba629ebf7edae5c7daad76
   - path: .opencode/rules/nestjs.md
     sha256: 7f84f9e844fff672d1d23642b849fa82c1cae28ec90ef9d3664bcad0403a82cf
   - path: .opencode/rules/nextjs.md
@@ -36,7 +50,7 @@ files:
   - path: .opencode/rules/prisma.md
     sha256: 748fa5947ffc5836a5e408320829af37479a6e40ab6252d520f6a2f5e830067b
   - path: .opencode/rules/react.md
-    sha256: 288bcb1909af8d4f465c9ea4216d187c0ea512eb5744adc9b2d662cb40e9d61c
+    sha256: 8fa3f22dff938f83db8cbbcf59f3269f2e9af134cee3b93ef7e7ff7df5f737dc
   - path: .opencode/rules/security.md
     sha256: 5034ce6185449480cb33c4a61cb11d244e91b775eba560e1fdf6e3151cfdbce2
   - path: .opencode/rules/tests.md
@@ -53,6 +67,20 @@ files:
     sha256: 47baf59d243ca223e4ba8c6b499f9deb8524510121a8b464a820d6be430aad44
   - path: .opencode/skills/build-story/scripts/repo-files.mjs
     sha256: f783eb5bb281f1ebe2779e0fce72d23837f3774a7d9ab05caa4715af7fa8788f
+  - path: .opencode/skills/check-security/SKILL.md
+    sha256: 3f5d45e3ce26960e66828fcbbe3b6f44731a927ef62d10b19ee91abfc4a272f6
+  - path: .opencode/skills/check-security/assets/security-questions.yml
+    sha256: efbd370d8a4910d5de9c48b2395871109134a558ea9f3fa638538b37657b3663
+  - path: .opencode/skills/check-security/output.schema.json
+    sha256: 41a36b83c89172397a68359d87cd520aeb705ac26a2ed8476dab5f5131a52f41
+  - path: .opencode/skills/check-security/scripts/check-schema.mjs
+    sha256: 47baf59d243ca223e4ba8c6b499f9deb8524510121a8b464a820d6be430aad44
+  - path: .opencode/skills/check-security/scripts/check-security-result.mjs
+    sha256: 2f257816fdd4b57ab288a64050ef21f5c064ada5f30671cc4acb99e41ae7cffb
+  - path: .opencode/skills/check-security/scripts/repo-files.mjs
+    sha256: f783eb5bb281f1ebe2779e0fce72d23837f3774a7d9ab05caa4715af7fa8788f
+  - path: .opencode/skills/check-security/templates/security-report.md
+    sha256: b6c54c4e8030e76f7512cc0e797f0c5423fae7060479f5da23dab50034d954a8
   - path: .opencode/skills/close-sprint/SKILL.md
     sha256: 193b09e9adbede5c694fcbe762cd8d64997e0baf75e14fba9d7545142a0d7f33
   - path: .opencode/skills/close-sprint/output.schema.json
@@ -102,7 +130,7 @@ files:
   - path: .opencode/skills/prepare-release/templates/release-plan.md
     sha256: 369ed320eb8903b07ed012e9f0936c69e0e986a731f751dff4f36949ac8dd68a
   - path: .opencode/skills/review-changes/SKILL.md
-    sha256: cd42afd09cbf2b3541b30d6cd483de266448882c91803c918a27e1990ba96cd0
+    sha256: 225f6a68698f37a4a68732c8c8226005d1472c9c0283d1f7d5872c62015af846
   - path: .opencode/skills/review-changes/assets/review-questions.yml
     sha256: d37be9365d15672a2d2e5929b0c05e3c580e83dd95a41efb4d68c430475e0a22
   - path: .opencode/skills/review-changes/output.schema.json
@@ -131,8 +159,18 @@ files:
   - path: opencode.json
     at:
       - instructions
+      - .opencode/rules/contracts.md
+    sha256: 704c8f94a2101fefe13f12fcfb147a46db9b2529e49d674b5d40a81a15d2131d
+  - path: opencode.json
+    at:
+      - instructions
       - .opencode/rules/delivery.md
     sha256: 41c47bdc3c9f70eb0a57eedd45ac49f6aa19a5aba4f9eab8baea6a6bb66e87de
+  - path: opencode.json
+    at:
+      - instructions
+      - .opencode/rules/login.md
+    sha256: 59ff568051d4f175b5a3c56cc77d130db4156e335f845f5de4cbc4b144d979c6
   - path: opencode.json
     at:
       - instructions
@@ -180,6 +218,12 @@ files:
       - servers
       - github
     sha256: 07ca62554ca794623dbf12eccfe37ed5bb8e4a0eddc949356523e0c2cada871a
+  - path: opencode.json
+    at:
+      - mcp
+      - servers
+      - notion
+    sha256: c2223d793b9ff6017dfb9e956fafdef65392855c771db419297b7e8875323211
   - path: opencode.json
     at:
       - mcp
