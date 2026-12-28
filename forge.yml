@@ -1,4 +1,4 @@
-# Settings of Forge. All keys: https://github.com/albertocanojaen/forge/blob/2ef22875eb09276b5ca047589a15495428a586b261a066c698fd725085cf9e70/docs/MVP.md#configuration
+# Settings of Forge. All keys: https://github.com/albertocanojaen/forge/blob/01ea27fed3cfa1d643dbd71cd60bd545ba3ac1392ca8d49e0c95e361a2174e31/docs/MVP.md#configuration
 version: 1
 # A second agent judges each criterion, and its answer can start another round.
 review: { model: claude-haiku-5-5, effort: medium }
@@ -12,6 +12,8 @@ later_rounds: { model: claude-sonnet-5-6, effort: medium }
 app:
   install: npm ci
   test: npm test -- --reporter=default --reporter=junit --outputFile.junit="$PWD/reports/junit.xml"
+  # Run after the tests. A failure goes to the next round, and the proof names it.
+  checks: [npm run lint, npm run build]
   junit: reports/junit.xml
 restrictions:
   - id: no-secrets-in-the-page
