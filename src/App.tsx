@@ -10,6 +10,9 @@ export default function App() {
       <button type="button" onClick={() => setCount(count + 1)}>
         Count is {count}
       </button>
+      <button type="button" disabled={count === 0} onClick={() => setCount(0)}>
+        Reset
+      </button>
       <p>
         SHA-256 of &quot;forge beta trial, second round&quot;: <code>{CHECKSUM}</code>
       </p>
